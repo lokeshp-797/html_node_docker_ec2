@@ -1,0 +1,30 @@
+Dockerfile
+*.pem
+
+# Version control
+.git
+.gitignore
+
+# Environment files
+.env
+.env.*
+
+# Development/Build artifacts
+node_modules
+build
+dist
+target
+
+# IDE/Editor files
+.vscode
+.idea
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Docker-related files (not needed inside the image build context)
+Dockerfile*
+docker-compose*
+.dockerignore
